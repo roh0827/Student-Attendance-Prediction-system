@@ -1,0 +1,201 @@
+id,name,rollNumber,attendance,totalDays,presentDays,department,semester
+1,Sneha Sharma,CO101,72,100,72,Computer Science,4
+2,Suraj Kale,ME102,88,100,88,Mechanical,3
+3,Prajakta Mane,CO103,55,100,55,Computer Science,3
+4,Vishal Mane,IN104,80,100,80,Information Technology,6
+5,Riya Pawar,IN105,71,100,71,Information Technology,4
+6,Omkar Joshi,EL106,91,100,91,Electrical,5
+7,Mayur Joshi,ME107,95,100,95,Mechanical,4
+8,Neha Deshmukh,IN108,87,100,87,Information Technology,2
+9,Neha More,ME109,79,100,79,Mechanical,2
+10,Akshay Desai,EL110,77,100,77,Electrical,1
+11,Pooja Deshmukh,IN111,68,100,68,Information Technology,6
+12,Rajesh Kulkarni,EL112,89,100,89,Electrical,3
+13,Suraj Mane,CO113,60,100,60,Computer Science,5
+14,Pranav Kulkarni,EL114,58,100,58,Electrical,3
+15,Madhuri Desai,IN115,92,100,92,Information Technology,6
+16,Akshay Pawar,EL116,68,100,68,Electrical,3
+17,Anjali Kale,EL117,70,100,70,Electrical,2
+18,Manish Deshmukh,CO118,82,100,82,Computer Science,6
+19,Tejas Shinde,IN119,56,100,56,Information Technology,2
+20,Anjali Kale,CI120,82,100,82,Civil,5
+21,Sneha Jadhav,EL121,74,100,74,Electrical,4
+22,Sonal Jadhav,CO122,85,100,85,Computer Science,1
+23,Pallavi Joshi,EL123,68,100,68,Electrical,1
+24,Amit Kulkarni,ME124,63,100,63,Mechanical,2
+25,Mayur Desai,EL125,74,100,74,Electrical,6
+26,Neelam Kale,EL126,73,100,73,Electrical,2
+27,Pooja Deshmukh,ME127,66,100,66,Mechanical,1
+28,Rahul Deshmukh,ME128,57,100,57,Mechanical,3
+29,Shivam Mane,CO129,57,100,57,Computer Science,4
+30,Siddharth Kulkarni,IN130,94,100,94,Information Technology,3
+31,Omkar Kale,EL131,74,100,74,Electrical,2
+32,Shreyas Deshmukh,EL132,75,100,75,Electrical,3
+33,Saurabh Mane,IN133,95,100,95,Information Technology,5
+34,Ruturaj More,CO134,82,100,82,Computer Science,6
+35,Pooja Sharma,CO135,71,100,71,Computer Science,3
+36,Shreyas Kale,CI136,59,100,59,Civil,1
+37,Yash Shinde,CI137,59,100,59,Civil,3
+38,Omkar Mane,CI138,77,100,77,Civil,1
+39,Sanket Desai,IN139,82,100,82,Information Technology,5
+40,Suraj Chavan,CI140,66,100,66,Civil,1
+41,Amit Jadhav,CI141,61,100,61,Civil,1
+42,Kavita Joshi,EL142,71,100,71,Electrical,1
+43,Pallavi Chavan,CO143,69,100,69,Computer Science,2
+44,Neha More,CO144,71,100,71,Computer Science,6
+45,Priyanka Pawar,CO145,62,100,62,Computer Science,2
+46,Manish Mane,EL146,90,100,90,Electrical,2
+47,Riya Sharma,ME147,87,100,87,Mechanical,3
+48,Anjali Mane,IN148,67,100,67,Information Technology,5
+49,Kavita Sharma,IN149,81,100,81,Information Technology,3
+50,Rajesh Chavan,EL150,56,100,56,Electrical,2
+51,Shreyas Pawar,EL151,82,100,82,Electrical,1
+52,Ajay Jadhav,IN152,77,100,77,Information Technology,2
+53,Nikhil Joshi,IN153,89,100,89,Information Technology,2
+54,Madhuri Kulkarni,ME154,71,100,71,Mechanical,1
+55,Shreyas Jadhav,IN155,60,100,60,Information Technology,2
+56,Rajesh Joshi,ME156,59,100,59,Mechanical,5
+57,Akash Sharma,EL157,64,100,64,Electrical,3
+58,Neha Chavan,CI158,65,100,65,Civil,2
+59,Saurabh Jadhav,EL159,67,100,67,Electrical,3
+60,Pallavi Patil,ME160,90,100,90,Mechanical,1
+61,Sagar Chavan,IN161,69,100,69,Information Technology,5
+62,Vaishnavi Pawar,CO162,76,100,76,Computer Science,3
+63,Aditya Joshi,ME163,68,100,68,Mechanical,6
+64,Ankita Kulkarni,CO164,91,100,91,Computer Science,3
+65,Abhishek Mane,IN165,68,100,68,Information Technology,5
+66,Pallavi Shinde,CI166,55,100,55,Civil,2
+67,Manish Kale,CO167,90,100,90,Computer Science,1
+68,Saurabh Chavan,EL168,91,100,91,Electrical,3
+69,Pooja More,ME169,80,100,80,Mechanical,3
+70,Nikhil Pawar,IN170,69,100,69,Information Technology,4
+71,Rohit Deshmukh,IN171,80,100,80,Information Technology,5
+72,Pallavi Pawar,CO172,80,100,80,Computer Science,6
+73,Akshay Kulkarni,EL173,86,100,86,Electrical,2
+74,Rohit Shinde,IN174,57,100,57,Information Technology,2
+75,Rakesh Deshmukh,ME175,87,100,87,Mechanical,3
+76,Saurabh Kulkarni,ME176,93,100,93,Mechanical,1
+77,Ajay Kale,IN177,77,100,77,Information Technology,2
+78,Neelam Chavan,CI178,87,100,87,Civil,5
+79,Shubham Pawar,CO179,70,100,70,Computer Science,2
+80,Siddharth More,EL180,71,100,71,Electrical,6
+81,Aditya Kale,ME181,89,100,89,Mechanical,3
+82,Anjali Sharma,EL182,75,100,75,Electrical,6
+83,Akshay Pawar,EL183,62,100,62,Electrical,2
+84,Trupti Desai,CO184,80,100,80,Computer Science,5
+85,Riya More,IN185,78,100,78,Information Technology,6
+86,Trupti Pawar,CI186,88,100,88,Civil,1
+87,Trupti Mane,CO187,67,100,67,Computer Science,5
+88,Ankita Sharma,CI188,60,100,60,Civil,1
+89,Omkar Patil,IN189,55,100,55,Information Technology,4
+90,Rahul Jadhav,EL190,66,100,66,Electrical,6
+91,Abhishek Kale,ME191,61,100,61,Mechanical,6
+92,Shivam Pawar,ME192,79,100,79,Mechanical,2
+93,Mayur More,CO193,58,100,58,Computer Science,3
+94,Ruturaj More,CI194,66,100,66,Civil,5
+95,Tejas Jadhav,ME195,71,100,71,Mechanical,6
+96,Vishal Joshi,EL196,63,100,63,Electrical,6
+97,Anjali Mane,CO197,56,100,56,Computer Science,3
+98,Aditya Kale,CI198,87,100,87,Civil,1
+99,Rahul Shinde,ME199,60,100,60,Mechanical,4
+100,Priya More,IN200,75,100,75,Information Technology,6
+101,Shubham Kale,EL201,90,100,90,Electrical,5
+102,Sonal Jadhav,CI202,63,100,63,Civil,4
+103,Amit Chavan,ME203,76,100,76,Mechanical,1
+104,Komal More,IN204,67,100,67,Information Technology,3
+105,Sonal Mane,CI205,92,100,92,Civil,3
+106,Neelam Kulkarni,CO206,80,100,80,Computer Science,2
+107,Kavita Mane,EL207,72,100,72,Electrical,4
+108,Ajay Desai,CI208,80,100,80,Civil,4
+109,Neha Jadhav,EL209,87,100,87,Electrical,1
+110,Akshay Pawar,CI210,74,100,74,Civil,3
+111,Shreyas Sharma,CI211,61,100,61,Civil,1
+112,Rohit Mane,CO212,86,100,86,Computer Science,3
+113,Rakesh Shinde,CI213,76,100,76,Civil,2
+114,Akshay Desai,CO214,66,100,66,Computer Science,5
+115,Rahul Deshmukh,EL215,64,100,64,Electrical,3
+116,Mayur Patil,CI216,60,100,60,Civil,6
+117,Swapnil Sharma,ME217,79,100,79,Mechanical,3
+118,Amit Shinde,ME218,95,100,95,Mechanical,6
+119,Sagar Mane,CO219,65,100,65,Computer Science,6
+120,Shreyas Patil,IN220,67,100,67,Information Technology,3
+121,Kavita Patil,ME221,76,100,76,Mechanical,2
+122,Priyanka Joshi,CI222,66,100,66,Civil,2
+123,Riya More,CI223,82,100,82,Civil,2
+124,Pallavi Jadhav,IN224,80,100,80,Information Technology,6
+125,Manish Pawar,CI225,56,100,56,Civil,4
+126,Sonal Joshi,CO226,75,100,75,Computer Science,1
+127,Ajay Shinde,CO227,92,100,92,Computer Science,3
+128,Priya Jadhav,IN228,63,100,63,Information Technology,3
+129,Yash More,EL229,79,100,79,Electrical,4
+130,Sanket Joshi,ME230,72,100,72,Mechanical,1
+131,Prajakta Kulkarni,EL231,72,100,72,Electrical,2
+132,Nikhil Jadhav,EL232,58,100,58,Electrical,6
+133,Anjali Desai,CI233,81,100,81,Civil,5
+134,Shivam Jadhav,EL234,59,100,59,Electrical,6
+135,Yash Kale,IN235,89,100,89,Information Technology,5
+136,Tejas Joshi,CI236,92,100,92,Civil,2
+137,Shreyas Jadhav,CO237,85,100,85,Computer Science,6
+138,Yash Patil,CO238,83,100,83,Computer Science,5
+139,Prajakta Kulkarni,IN239,62,100,62,Information Technology,6
+140,Aishwarya Chavan,EL240,65,100,65,Electrical,3
+141,Siddharth Patil,ME241,55,100,55,Mechanical,5
+142,Sagar Chavan,EL242,66,100,66,Electrical,1
+143,Suraj Shinde,EL243,65,100,65,Electrical,1
+144,Ruturaj Joshi,ME244,90,100,90,Mechanical,5
+145,Rajesh More,IN245,70,100,70,Information Technology,4
+146,Pranav Kale,CI246,82,100,82,Civil,1
+147,Pallavi Kale,CI247,71,100,71,Civil,4
+148,Monika Pawar,ME248,62,100,62,Mechanical,6
+149,Swapnil Pawar,IN249,62,100,62,Information Technology,6
+150,Swapnil Mane,CI250,62,100,62,Civil,5
+151,Akash Kale,ME251,58,100,58,Mechanical,6
+152,Pooja Mane,CO252,68,100,68,Computer Science,5
+153,Akshay Jadhav,EL253,60,100,60,Electrical,1
+154,Siddharth Kulkarni,ME254,59,100,59,Mechanical,3
+155,Neelam Jadhav,CI255,69,100,69,Civil,3
+156,Neelam Jadhav,IN256,85,100,85,Information Technology,6
+157,Anjali Sharma,CI257,79,100,79,Civil,5
+158,Anjali Mane,IN258,70,100,70,Information Technology,5
+159,Pallavi Desai,CI259,80,100,80,Civil,5
+160,Siddharth Patil,ME260,78,100,78,Mechanical,2
+161,Komal Pawar,CO261,63,100,63,Computer Science,1
+162,Akash Patil,ME262,76,100,76,Mechanical,1
+163,Tejas Sharma,CI263,81,100,81,Civil,4
+164,Rohit Shinde,ME264,66,100,66,Mechanical,4
+165,Abhishek Jadhav,ME265,81,100,81,Mechanical,3
+166,Abhishek Kale,IN266,82,100,82,Information Technology,5
+167,Kunal Mane,ME267,88,100,88,Mechanical,4
+168,Manish Pawar,ME268,76,100,76,Mechanical,6
+169,Suraj Kale,CI269,69,100,69,Civil,4
+170,Neha More,EL270,72,100,72,Electrical,3
+171,Trupti Sharma,CO271,71,100,71,Computer Science,2
+172,Swapnil Kulkarni,CI272,60,100,60,Civil,1
+173,Anjali Jadhav,CI273,81,100,81,Civil,6
+174,Akash Shinde,EL274,55,100,55,Electrical,6
+175,Manish Desai,ME275,89,100,89,Mechanical,3
+176,Monika Kulkarni,CO276,57,100,57,Computer Science,5
+177,Abhishek More,CI277,58,100,58,Civil,5
+178,Shreyas Pawar,ME278,92,100,92,Mechanical,6
+179,Vishal Pawar,ME279,70,100,70,Mechanical,6
+180,Kavita Sharma,CO280,59,100,59,Computer Science,1
+181,Manish Chavan,IN281,90,100,90,Information Technology,5
+182,Abhishek Mane,IN282,95,100,95,Information Technology,2
+183,Kunal Deshmukh,ME283,93,100,93,Mechanical,5
+184,Ankita Deshmukh,CO284,56,100,56,Computer Science,5
+185,Suraj Desai,CI285,80,100,80,Civil,5
+186,Ajay Chavan,IN286,72,100,72,Information Technology,2
+187,Komal Jadhav,IN287,77,100,77,Information Technology,6
+188,Akshay More,CI288,55,100,55,Civil,5
+189,Sayali Chavan,CI289,61,100,61,Civil,2
+190,Neha Sharma,IN290,68,100,68,Information Technology,6
+191,Ruturaj Patil,ME291,79,100,79,Mechanical,3
+192,Sneha Joshi,EL292,90,100,90,Electrical,4
+193,Ankita Pawar,EL293,94,100,94,Electrical,1
+194,Sayali Pawar,CO294,77,100,77,Computer Science,3
+195,Kunal Pawar,ME295,71,100,71,Mechanical,2
+196,Neha Sharma,EL296,91,100,91,Electrical,4
+197,Akshay More,CO297,56,100,56,Computer Science,5
+198,Shreyas Shinde,IN298,79,100,79,Information Technology,6
+199,Pranav Jadhav,EL299,75,100,75,Electrical,6
+200,Rohit Kulkarni,IN300,88,100,88,Information Technology,5
